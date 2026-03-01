@@ -1,0 +1,4 @@
+*.exe
+*.exe~
+devices.json
+.todo
